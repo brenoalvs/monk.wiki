@@ -1,5 +1,5 @@
 ### Homepage
-When an user try to access the homepage adding the language paremeter we must filter posts by language.
+When an user try to access the homepage adding the language parameter we must filter posts by language.
 - `example.com`
 - `example.com/?lang=en`
 - `example.com/en`
