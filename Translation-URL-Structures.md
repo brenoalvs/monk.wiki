@@ -12,7 +12,7 @@ When an user try to access a single post or page that is not from default langua
 - `example.com/en/about`
 
 
-### Post Type Archives
+### Archive Page
 When an user try to access a post type archive that is not from default language we must prefix the language on the URL and filter posts by language.
 - `example.com/produtos`
 - `example.com/en/products`
