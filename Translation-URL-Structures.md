@@ -24,7 +24,7 @@ When an user try to access a post type archive that is not from default language
 - `example.com/2016`
 - ` example.com/en_US/2016`
 
-##### If it's year and mounth.
+##### If it's year and month.
 - `example.com/2016/12`
 - ` example.com/en_US/2016/12`
 
