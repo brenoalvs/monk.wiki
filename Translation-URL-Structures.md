@@ -1,10 +1,12 @@
-### Homepage
+Follow the Page Types defined on [WP Hierarchy](https://wphierarchy.com/)
+
+### Site Front Page
 When an user try to access the homepage adding the language parameter we must filter posts by language.
 - `example.com`
 - `example.com/?lang=en`
 - `example.com/en`
 
-### Single Post/Page
+### Singular Page
 When an user try to access a single post or page that is not from default language we must prefix the language on the URL of the post.
 - `example.com/sobre`
 - `example.com/en/about`
