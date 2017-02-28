@@ -1,5 +1,5 @@
 ### Introduction Docs
-- [How Translations Works?](#)
+- [How translations work?](#)
 - [Translations URLs](#)
 
 ### Contributor Docs
