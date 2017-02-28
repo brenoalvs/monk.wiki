@@ -1,1 +1,1 @@
-[Monk](https://wordpress.org/plugins/monk) is an open-source translation plugin for [WordPress](https://wordpress.org/). Help us to make information more accessible on the internet. 🌐 
+[Monk](https://wordpress.org/plugins/monk) is an open-source translation plugin for [WordPress](https://wordpress.org/).<br />Help us to make information more accessible on the internet. 🌐 
