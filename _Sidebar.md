@@ -4,5 +4,5 @@
 
 ### Contributor Docs
 - [Getting Started](#)
-- [Commit Guidelines](#)
+- [Guidelines](#)
 - [Testing Checklist](#)
