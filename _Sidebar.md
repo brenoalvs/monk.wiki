@@ -1,8 +1,8 @@
-### Introduction Docs
+### General Docs
 - [How Translations Work?](#)
 - [Translations URLs](#)
 
 ### Contributor Docs
-- [Getting Started Contribuiting](#)
+- [Getting Started](#)
 - [Commit Guidelines](#)
 - [Testing Checklist](#)
