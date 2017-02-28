@@ -1,7 +1,7 @@
-## Introduction Docs
+### Introduction Docs
 - [How Translations Works?](#)
 - [Translations URLs](#)
 
-## Contributor Docs
+### Contributor Docs
 - [Commit Guidelines](#)
 - [Testing Checklist](#)
