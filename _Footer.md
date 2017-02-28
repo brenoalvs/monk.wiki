@@ -1,1 +1,1 @@
-Monk is an open-source plugin for WordPress.
+[Monk](https://wordpress.org/plugins/monk) is an open-source translation plugin for [WordPress](https://wordpress.org/). Help us to make information more accessible on the internet. 🌐 
