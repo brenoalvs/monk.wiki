@@ -1,8 +1,8 @@
-#### General Docs
+#### Plugin Documentation
+- [Getting Started](#)
 - [How Translations Work?](#)
 - [Translations URLs](#)
 
-#### Contributor Docs
-- [Getting Started](#)
+#### Contributor Documentation
 - [Guidelines](#)
 - [Testing Checklist](#)
