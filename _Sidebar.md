@@ -4,5 +4,5 @@
 - [Translations URLs](#)
 
 #### Contributor Documentation
-- [Guidelines](#)
+- [Guidelines](https://github.com/brenoalvs/monk/blob/release-files/.github/CONTRIBUTING.md)
 - [Testing Checklist](#)
