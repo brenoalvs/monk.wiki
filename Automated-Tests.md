@@ -5,7 +5,7 @@ Here you will learn how to configure and run our acceptance tests.
 For these tests you will need:
 + The iMacros Browser Automation Tool. You can download it for your browser:
 [Google Chrome](https://chrome.google.com/webstore/detail/imacros-for-chrome/cplklnmnlbnpmjogncfgfijoopmnlemp)
-[Mozilla Firefox](https://addons.mozilla.org/pt-BR/firefox/addon/imacros-for-firefox/)
+
 + And the extension that lets you open and save test files. Download it for your OS:
 [Linux:](http://download.imacros.net/archive/iMacros-Cr/imacros_fio.tar.gz)
 [Mac:](http://download.imacros.net/archive/iMacros-Cr/iMacros-for-Chrome-File-Access-Setup-Mac.dmg)
