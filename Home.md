@@ -1,1 +1,1 @@
-Welcome to the monk wiki!
+Welcome to the Monk wiki!
