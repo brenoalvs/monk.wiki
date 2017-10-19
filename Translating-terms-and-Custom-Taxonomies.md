@@ -5,10 +5,9 @@ For a greater classification of your content, taxonomies are the best WordPress 
 3 - Choose the **Language using the box at the bottom**  
 4 - Click the button **Add New Category**  
 
-[screenshot]
+![](https://github.com/brenoalvs/monk/blob/develop/.github/screenshots/wiki7.png)
 
 This procedure would be the **same for custom taxonomies**, once you’re in their pages
-
 
 To translate existing taxonomies
 
@@ -17,4 +16,4 @@ To translate existing taxonomies
 3 - Add a **Name, Slug** and **Description**  
 4 - Save it with **Add New Category** button  
 
-[screenshot]
+![](https://github.com/brenoalvs/monk/blob/develop/.github/screenshots/wiki8.png)
