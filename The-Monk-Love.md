@@ -6,10 +6,10 @@ To activate do these simple steps:
 3 - Look for the preferred **sidebar** and click to edit the Language Switcher  
 4 - Check the option **“Monk Love”**  
 
-[screenshot]
+![](https://github.com/brenoalvs/monk/blob/develop/.github/screenshots/wiki13.png)
 
 Now you pages and posts will display this message under the Language Switcher
 
-[screenshot]
+![](https://github.com/brenoalvs/monk/blob/develop/.github/screenshots/wiki14.png)
 
 Thank you so much for the appreciation and we will keep the hard work to offer you the best user experience we can.
