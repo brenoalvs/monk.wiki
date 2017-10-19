@@ -5,7 +5,7 @@ Here you will learn how to translate menus, creating a better experience for you
 3 - Choose its **language** using the **selector**  
 4 - Click in **Create Menu**  
 
-[screenshot]
+![](https://github.com/brenoalvs/monk/blob/develop/.github/screenshots/wiki10.png)
 
 Now editing this menu you will have only the **content translated to the same language**.
 
@@ -20,4 +20,4 @@ Now you can translate your menu:
 1 - Enter its edit page  
 2 - Click **Add Translation +** button next to the menu name or use the section **Menu Translations**  
 
-[screenshot]
+![](https://github.com/brenoalvs/monk/blob/develop/.github/screenshots/wiki11.png)
