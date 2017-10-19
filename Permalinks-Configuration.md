@@ -7,6 +7,6 @@ Monk has the option **to not show your site language in links** to content trans
 1 - Go to **Monk Settings Page > General** tab  
 2 - Uncheck the option **Show default language in URL**  
 
-[screenshot]
+![](https://github.com/brenoalvs/monk/blob/develop/.github/screenshots/wiki9.png)
 
 Don’t worry about SEO, Monk is built focusing in a better experience for your sites and content. The links use an API which maintains the ranking of your posts urls.
