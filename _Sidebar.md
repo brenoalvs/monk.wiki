@@ -5,7 +5,7 @@
 
 #### Contributor Documentation
 - [Guidelines](https://github.com/brenoalvs/monk/blob/release-files/.github/CONTRIBUTING.md)
-- [Testing Checklist](#)
+- [Testing Checklist](https://github.com/brenoalvs/monk/wiki/Manual-Testing-Checklist)
 
 #### User Documentation
 - [Installing And Setting Up Monk](https://github.com/brenoalvs/monk/wiki/Installing-And-Setting-Up-Monk)
