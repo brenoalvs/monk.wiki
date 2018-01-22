@@ -1,12 +1,3 @@
-#### Plugin Documentation
-- [Getting Started](#)
-- [How Translations Work?](#)
-- [Translations URLs](#)
-
-#### Contributor Documentation
-- [Guidelines](https://github.com/brenoalvs/monk/blob/release-files/.github/CONTRIBUTING.md)
-- [Testing Checklist](https://github.com/brenoalvs/monk/wiki/Manual-Testing-Checklist)
-
 #### User Documentation
 - [Installing And Setting Up Monk](https://github.com/brenoalvs/monk/wiki/Installing-And-Setting-Up-Monk)
 - [Setting a Language to Existing Content](https://github.com/brenoalvs/monk/wiki/Setting-a-Language-to-Existing-Content)
@@ -19,3 +10,7 @@
 - [Creating and Translating Menus](https://github.com/brenoalvs/monk/wiki/Creating-and-Translating-Menus)
 - [Permalinks Configuration](https://github.com/brenoalvs/monk/wiki/Permalinks-Configuration)
 - [How to use the Language Shortcode](https://github.com/brenoalvs/monk/wiki/How-to-use-the-Language-Shortcode)
+
+#### Contributor Documentation
+- [Guidelines](https://github.com/brenoalvs/monk/blob/master/.github/CONTRIBUTING.md)
+- [Testing Checklist](https://github.com/brenoalvs/monk/wiki/Manual-Testing-Checklist)
